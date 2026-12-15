@@ -821,7 +821,7 @@ width: 23%;
   gap: 15px;
 }
 
-ul{
+.extra-links ul{
   list-style: none;
   color: oklch(0.71 0.02 261.32);
   font-size: 16px;
@@ -830,13 +830,19 @@ ul{
   margin: 0px 150px 0 0;
 }
 
-li{
+.extra-links li{
   margin-bottom: 12px;
 }
 
-li:hover{
+.soc-logo:hover , .soc-logo:hover{
   color: white;
+  background-color: #1877F2;
   cursor: pointer;
+}
+
+.extra-links li:hover{
+color: white;
+cursor: pointer;
 }
 
 .spec{
